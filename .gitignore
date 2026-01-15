@@ -1,0 +1,21 @@
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# Dataset (large files not tracked)
+dataset/
+data/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
